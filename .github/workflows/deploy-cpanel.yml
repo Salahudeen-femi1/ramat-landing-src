@@ -24,7 +24,10 @@ jobs:
 
       - name: Install dependencies
         run: npm install
-        
+
+      - name: Build project
+        run: npm run build
+
       - name: Deploy via FTP to Go54 cPanel
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
